@@ -1,6 +1,6 @@
 module github.com/meshery-extensions/kubectl-meshsync-snapshot
 
-go 1.26.4
+go 1.27.1
 
 // replace github.com/meshery/meshsync v0.8.23 => ../meshsync
 
